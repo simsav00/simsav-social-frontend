@@ -150,8 +150,6 @@ npm run build
 └── vite.config.js
 
 27 directories, 78 files
-
-28 directories, 77 files
 ```
 ### FYI, being a beta version:
 <small>It contains some notable bugs that ive spotted and will plan to fix them later in my spare time.</small>
