@@ -1,0 +1,109 @@
+{
+    "locale": "tr-TR",
+
+    "pleaseWait": "Lütfen bekleyin...",
+    "copiedToClipboard": "Panoya kopyalandı.",
+    "noContentFound": "İçerik bulunamadı.",
+    "appSettingsTitle": "Ayarlar",
+    "skipToMainContent": "Ana içeriğe atla",
+    "saveChanges": "Değişiklikleri Kaydet",
+    "moreActions": "Daha Fazla İşlem",
+    "no": "Hayır",
+    "cancel": "İptal",
+    "yes": "Evet",
+    "confirm": "Onayla",
+
+    "menuHome": "Ana sayfa",
+    "menuUsers": "Kullanıcılar sayfası",
+    "menuNewPost": "Yeni gönderi sayfası",
+    "menuUserArea": "Hesabım sayfası",
+    "menuSettings": "Ayarlar penceresini aç",
+
+    "loginHeading": "Tekrar hoş geldiniz",
+    "loginSubheading": "Başlamak için giriş yapın",
+    "loginFooterText": "Yeni misiniz?",
+    "loginFooterLinkText": "Hesap oluştur",
+    "loginUsernamePlaceholder": "Kullanıcı adı",
+    "loginPasswordPlaceholder": "Şifre",
+    "loginButton": "Giriş Yap",
+    "loginError401": "Geçersiz kimlik bilgileri.",
+    "loginErrorEmpty": "Kullanıcı adı veya şifre boş olamaz.",
+
+    "registerHeading": "Hadi başlayalım",
+    "registerSubheading": "Hesap oluştur",
+    "registerFooterText": "Zaten hesabınız var mı?",
+    "registerFooterLinkText": "Giriş Yap",
+    "registerUsernamePlaceholder": "Kullanıcı adı",
+    "registerPasswordPlaceholder": "Şifre",
+    "registerConfirmPasswordPlaceholder": "Şifreyi onayla",
+    "registerButton": "Kayıt Ol",
+    "registerSuccess": "Hesap başarıyla oluşturuldu, lütfen giriş yapın.",
+    "registerErrorEmpty": "Lütfen tüm alanları doldurun.",
+    "registerError409": "Bu isimde bir kullanıcı zaten mevcut.",
+    "registerErrorUsername": "Kullanıcı adı sadece 3-20 karakter olabilir.",
+    "registerErrorPassword": "Şifre sadece 6-32 karakter olabilir.",
+    "registerErrorMismatch": "Şifre ve şifre onayı eşleşmiyor.",
+
+    "postCardTitle": "Yeni gönderi",
+    "postEditCardTitle": "Gönderiyi düzenle ({{id}})",
+    "postTitlePlaceholder": "Başlık",
+    "postDescriptionPlaceholder": "Açıklama",
+    "postFilePlaceholder": "Medya yükle",
+    "postSubmitValue": "Gönderi oluştur",
+    "postEditSubmitValue": "Gönderiyi düzenle",
+    "postMissingIdentificationId": "Gönderi kimliği dahil edilmedi.",
+
+    "postErrorTitleEmpty": "Başlık gereklidir.",
+    "postErrorTitleLength": "Başlık 3-96 karakter olmalıdır.",
+    "postErrorDescLength": "Açıklama 620 karakterden uzun olamaz.",
+    "postErrorFileSize": "Dosya boyutu 20MB'ı aşamaz.",
+    "postMedia": "{{username}} tarafından paylaşılan medya",
+
+    "postCardLike": "Gönderiyi beğen {{id}}",
+    "postCardView": "Gönderiyi görüntüle {{id}}",
+    "postCardShare": "Gönderiyi paylaş {{id}}",
+    "postCardEdit": "Gönderiyi düzenle {{id}}",
+    "postCardDelete": "Gönderiyi sil {{id}}",
+
+    "viewPostTitle": "Gönderiyi görüntüle ({{id}})",
+    "viewPostCommentsTitle": "Yorumlar ({{length}})",
+
+    "commentErrorEmpty": "Yorum gereklidir.",
+    "commentErrorLength": "Yorum 320 karakterden uzun olamaz",
+    "commentCardDelete": "Yorumu sil {{id}}",
+    "commentPlaceholder": "Yorum (maks. 320)",
+    "commentSubmitValue": "Yorum gönder",
+
+    "alterPasswordErrorEmpty": "Yetersiz alanlar.",
+    "alterPasswordMismatch": "Yeni şifre ve şifre onayı eşleşmiyor.",
+
+    "alterBioErrorLength": "Biyografi 320 karakterden uzun olamaz.",
+
+    "alterAvatarErrorEmpty": "Avatar gereklidir.",
+    "alterAvatarErrorFilesize": "Avatar boyutu {{size}}MB'ı aşamaz.",
+
+    "userUserPosts": "{{username}} kullanıcısının gönderileri",
+    "userUserAvatar": "{{username}} kullanıcısının profil resmi",
+    "userUserPostsNone": "Bu kullanıcı henüz gönderi paylaşmadı.",
+    "userPostsText": "gönderi",
+    "userLikesText": "beğeni",
+    "userJoinedText": "katılma tarihi",
+
+    "userPwdTitle": "Şifre değiştir",
+    "userPwdOldPlaceholder": "Eski şifre",
+    "userPwdNewPlaceholder": "Yeni şifre",
+    "userPwdConfirmPlaceholder": "Şifreyi onayla",
+    "userPwdSubmitValue": "Şifreyi değiştir",
+    "userAlterPwdSuccess": "Şifre başarıyla değiştirildi.",
+
+    "userAvatarTitle": "Avatar değiştir",
+    "userAlterAvatarSuccess": "Avatar başarıyla değiştirildi, değişiklik görünmüyorsa lütfen sayfayı yenileyin.",
+
+    "userBioTitle": "Hakkımda",
+    "userAlterBioSuccess": "Biyografi başarıyla değiştirildi.",
+    "userBioPlaceholder": "İnsanlara kendiniz hakkında daha fazla bilgi verin.",
+
+    "userMoreActions": "Daha Fazla İşlem",
+
+    "turnstileHasntVerified": "Lütfen önce captcha'yı doğrulayın."
+}

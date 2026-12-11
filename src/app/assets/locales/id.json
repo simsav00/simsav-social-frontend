@@ -1,0 +1,108 @@
+{
+    "locale": "id-ID",
+
+    "pleaseWait": "Mohon tunggu...",
+    "copiedToClipboard": "Disalin ke clipboard.",
+    "noContentFound": "Tidak ada konten ditemukan.",
+    "appSettingsTitle": "Pengaturan",
+    "skipToMainContent": "Lewati ke konten utama",
+    "saveChanges": "Simpan Perubahan",
+    "moreActions": "Tindakan Lainnya",
+    "no": "Tidak",
+    "cancel": "Batal",
+    "yes": "Ya",
+    "confirm": "Konfirmasi",
+
+    "menuHome": "Beranda",
+    "menuUsers": "Halaman Pengguna",
+    "menuNewPost": "Halaman Postingan Baru",
+    "menuUserArea": "Akun Saya",
+    "menuSettings": "Buka dialog pengaturan",
+
+    "loginHeading": "Selamat datang kembali",
+    "loginSubheading": "Masuk untuk memulai",
+    "loginFooterText": "Baru di sini?",
+    "loginFooterLinkText": "Buat akun",
+    "loginUsernamePlaceholder": "Nama pengguna",
+    "loginPasswordPlaceholder": "Kata sandi",
+    "loginButton": "Masuk",
+    "loginError401": "Kredensial tidak valid.",
+    "loginErrorEmpty": "Nama pengguna atau kata sandi tidak boleh kosong.",
+
+    "registerHeading": "Mari kita mulai",
+    "registerSubheading": "Buat akun",
+    "registerFooterText": "Sudah punya akun?",
+    "registerFooterLinkText": "Masuk",
+    "registerUsernamePlaceholder": "Nama pengguna",
+    "registerPasswordPlaceholder": "Kata sandi",
+    "registerConfirmPasswordPlaceholder": "Konfirmasi kata sandi",
+    "registerButton": "Daftar",
+    "registerSuccess": "Akun berhasil dibuat, silakan masuk.",
+    "registerErrorEmpty": "Harap isi semua kolom yang tersedia.",
+    "registerError409": "Pengguna dengan nama tersebut sudah ada.",
+    "registerErrorUsername": "Nama pengguna hanya boleh 3-20 karakter.",
+    "registerErrorPassword": "Kata sandi hanya boleh 6-32 karakter.",
+    "registerErrorMismatch": "Kata sandi dan konfirmasi kata sandi tidak cocok.",
+
+    "postCardTitle": "Postingan baru",
+    "postEditCardTitle": "Edit postingan ({{id}})",
+    "postTitlePlaceholder": "Judul",
+    "postDescriptionPlaceholder": "Deskripsi",
+    "postFilePlaceholder": "Unggah media",
+    "postSubmitValue": "Buat postingan",
+    "postEditSubmitValue": "Edit postingan",
+    "postMissingIdentificationId": "ID postingan tidak disertakan.",
+
+    "postErrorTitleEmpty": "Judul wajib diisi.",
+    "postErrorTitleLength": "Judul harus 3-96 karakter.",
+    "postErrorDescLength": "Deskripsi tidak boleh lebih dari 620 karakter.",
+    "postErrorFileSize": "Ukuran file tidak boleh melebihi 20MB.",
+    "postMedia": "Media diposting oleh {{username}}",
+
+    "postCardLike": "Sukai postingan {{id}}",
+    "postCardView": "Lihat postingan {{id}}",
+    "postCardShare": "Bagikan postingan {{id}}",
+    "postCardEdit": "Edit postingan {{id}}",
+    "postCardDelete": "Hapus postingan {{id}}",
+
+    "viewPostTitle": "Lihat postingan ({{id}})",
+    "viewPostCommentsTitle": "Komentar ({{length}})",
+
+    "commentErrorEmpty": "Komentar wajib diisi.",
+    "commentErrorLength": "Komentar tidak boleh lebih dari 320 karakter",
+    "commentCardDelete": "Hapus komentar {{id}}",
+    "commentPlaceholder": "Komentar (maks. 320)",
+    "commentSubmitValue": "Kirim komentar",
+
+    "alterPasswordErrorEmpty": "Kolom tidak lengkap.",
+    "alterPasswordMismatch": "Kata sandi baru dan konfirmasi kata sandi tidak cocok.",
+
+    "alterBioErrorLength": "Bio tidak boleh lebih dari 320 karakter.",
+
+    "alterAvatarErrorEmpty": "Avatar wajib diisi.",
+    "alterAvatarErrorFilesize": "Avatar tidak boleh melebihi ukuran {{size}}MB.",
+
+    "userUserPosts": "Postingan {{username}}",
+    "userUserAvatar": "Foto profil {{username}}",
+    "userUserPostsNone": "Pengguna ini belum memposting apa pun.",
+    "userPostsText": "postingan",
+    "userLikesText": "suka",
+    "userJoinedText": "bergabung",
+
+    "userPwdTitle": "Ubah kata sandi",
+    "userPwdOldPlaceholder": "Kata sandi lama",
+    "userPwdNewPlaceholder": "Kata sandi baru",
+    "userPwdConfirmPlaceholder": "Konfirmasi kata sandi",
+    "userPwdSubmitValue": "Ubah kata sandi",
+    "userAlterPwdSuccess": "Kata sandi berhasil diubah.",
+
+    "userAvatarTitle": "Ubah avatar",
+    "userAlterAvatarSuccess": "Avatar berhasil diubah, jika perubahan tidak terlihat, silakan muat ulang halaman.",
+
+    "userBioTitle": "Tentang saya",
+    "userAlterBioSuccess": "Bio berhasil diubah.",
+    "userBioPlaceholder": "Ceritakan lebih banyak tentang diri Anda.",
+    "userMoreActions": "Aksi Lainnya",
+
+    "turnstileHasntVerified": "Silakan verifikasi captcha terlebih dahulu."
+}

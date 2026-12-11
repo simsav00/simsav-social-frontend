@@ -1,0 +1,57 @@
+
+[data-theme=evo]{
+    --background: hsl(219,50%,10%);
+    --surface: hsl(220,22%,20%);
+    --surface-2: hsl(220,22%,27%);
+    --surface-3: hsl(220,22%,35%);
+    --surface-4: hsl(220,22%,45%);
+
+    --text-primary: hsl(0,0%,100%);
+    --text-secondary: hsl(0,0%,85%);
+    --text-muted: hsl(0,0%,60%);
+
+    --backdrop: hsla(0,0%,0%,.2);
+    --backdrop-dark: hsla(0,0%,0%,.8);
+
+    --link: hsl(186,100%,60%);
+
+    color-scheme: dark;
+}
+
+[data-theme=oled]{
+    --background: hsl(0,0%,0%);
+    --surface: hsl(0,0%,10%);
+    --surface-2: hsl(0,0%,15%);
+    --surface-3: hsl(0,0%,20%);
+    --surface-4: hsl(0,0%,25%);
+
+    --text-primary: hsl(0,0%,100%);
+    --text-secondary: hsl(0,0%,85%);
+    --text-muted: hsl(0,0%,60%);
+
+    --backdrop: hsla(0,0%,0%,.2);
+    --backdrop-dark: hsla(0,0%,0%,.8);
+
+    --link: hsl(186,100%,60%);  
+
+    color-scheme: dark;
+}
+
+[data-theme=light] {
+    --background: hsl(0, 0%, 100%);
+    --surface: hsl(0, 0%, 96%);
+    --surface-2: hsl(0, 0%, 92%);
+    --surface-3: hsl(0, 0%, 88%);
+    --surface-4: hsl(0, 0%, 84%);
+
+    --text-primary: hsl(0, 0%, 10%);
+    --text-secondary: hsl(0, 0%, 28%);
+    --text-muted: hsl(0, 0%, 48%);
+
+    --backdrop: hsla(0, 0%, 0%, 0.15);
+    --backdrop-dark: hsla(0, 0%, 0%, 0.5);
+
+    --link: hsl(186, 100%, 34%);
+    color-scheme: light;
+}
+

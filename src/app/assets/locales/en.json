@@ -1,0 +1,109 @@
+{
+    "locale": "en-GB",
+
+    "pleaseWait": "Please wait...",
+    "copiedToClipboard": "Copied to clipboard.",
+    "noContentFound": "No content found.",
+    "appSettingsTitle": "Settings",
+    "skipToMainContent": "Skip to main content",
+    "saveChanges": "Save Changes",
+    "moreActions": "More Actions",
+    "no": "No",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "confirm": "Confirm",
+
+    "menuHome": "Home page",
+    "menuUsers": "Users page",
+    "menuNewPost": "New post page",
+    "menuUserArea": "My account page",
+    "menuSettings": "Open settings dialogue",
+
+    "loginHeading": "Welcome back",
+    "loginSubheading": "Sign in to get started",
+    "loginFooterText": "New here?",
+    "loginFooterLinkText": "Create an account",
+    "loginUsernamePlaceholder": "Username",
+    "loginPasswordPlaceholder": "Password",
+    "loginButton": "Login",
+    "loginError401": "Invalid credentials.",
+    "loginErrorEmpty": "Username or password cannot be empty.",
+    
+    "registerHeading": "Let's get started",
+    "registerSubheading": "Create an account",
+    "registerFooterText": "Already have an account?",
+    "registerFooterLinkText": "Login",
+    "registerUsernamePlaceholder": "Username",
+    "registerPasswordPlaceholder": "Password",
+    "registerConfirmPasswordPlaceholder": "Confirm password",
+    "registerButton": "Register",
+    "registerSuccess": "Account created successfully, please log in.",
+    "registerErrorEmpty": "Please fill all of the available fields.",
+    "registerError409": "A user with the name already exists.",
+    "registerErrorUsername": "Username can only be 3-20 characters.",
+    "registerErrorPassword": "Password can only be 6-32 characters.",
+    "registerErrorMismatch": "Password and confirm password do not match.",
+
+    "postCardTitle": "New post",
+    "postEditCardTitle": "Edit post ({{id}})",
+    "postTitlePlaceholder": "Title",
+    "postDescriptionPlaceholder": "Description",
+    "postFilePlaceholder": "Upload media",
+    "postSubmitValue": "Create post",
+    "postEditSubmitValue": "Edit post",
+    "postMissingIdentificationId": "Post id not included.",
+
+    "postErrorTitleEmpty": "Title is required.",
+    "postErrorTitleLength": "Title must be 3-96 characters.",
+    "postErrorDescLength": "Description cannot be longer than 620 characters.",
+    "postErrorFileSize": "File size cannot exceed 20MB.",
+    "postMedia": "Media posted by {{username}}",
+
+    "postCardLike": "Like post {{id}}",
+    "postCardView": "View post {{id}}",
+    "postCardShare": "Share post {{id}}",
+    "postCardEdit": "Edit post {{id}}",
+    "postCardDelete": "Delete post {{id}}",
+
+    "viewPostTitle": "View post ({{id}})",
+    "viewPostCommentsTitle": "Comments ({{length}})",
+
+    "commentErrorEmpty": "Comment is required.",
+    "commentErrorLength": "Comment cannot be longer than 320 characters",
+    "commentCardDelete": "Delete comment {{id}}",
+    "commentPlaceholder": "Comment (max. 320)",
+    "commentSubmitValue": "Post comment",
+    
+    "alterPasswordErrorEmpty": "Insufficient fields.",
+    "alterPasswordMismatch": "New password and confirm password do not match.",
+
+    "alterBioErrorLength": "Bio cannot be longer than 320 characters.",
+
+    "alterAvatarErrorEmpty": "Avatar is required.",
+    "alterAvatarErrorFilesize": "Avatar must not exceed {{size}}MB in size.",
+    
+    "userUserPosts": "{{username}}'s posts",
+    "userUserAvatar": "{{username}}'s profile picture",
+    "userUserPostsNone": "This user hasn't posted yet.",
+    "userPostsText": "posts",
+    "userLikesText": "likes",
+    "userJoinedText": "joined",
+
+    "userPwdTitle": "Change password",
+    "userPwdOldPlaceholder": "Old password",
+    "userPwdNewPlaceholder": "New password",
+    "userPwdConfirmPlaceholder": "Confirm password",
+    "userPwdSubmitValue": "Change password",
+    "userAlterPwdSuccess": "Password changed successfully.",
+    
+    "userAvatarTitle": "Change avatar",
+    "userAlterAvatarSuccess": "Avatar changed successfully, if change is not present, please reload the page.",
+
+    "userBioTitle": "About me",
+    "userAlterBioSuccess": "Changed bio successfully.",
+    "userBioPlaceholder": "Tell people more about you.",
+
+    "userMoreActions": "More Actions",
+
+    "turnstileHasntVerified": "Verify the captcha first."
+}

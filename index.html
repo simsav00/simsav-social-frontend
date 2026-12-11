@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/webp" href="/logo-96.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta name="description" content="simsav social - no algo, no politics, no ai.">
+
+    <meta property="og:title" content="simsav-social" />
+    <meta property="og:description" content="simsav social - no algo, no politics, no ai." />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:type" content="website" />
+
+    <!-- PWA thingy start -->
+    <link rel="shortcut icon" href="logo/logo-192.png" type="image/png">
+    <meta name="theme-color" content="#000">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-title" content="simsav-social">
+    <link rel="touch-icon" href="logo/logo-192.png">
+    <link rel="shortcut-icon" href="logo/logo-192.png" type="image/png">
+
+    <style>
+        html{
+            background: black;
+        }
+    </style>
+
+    <script id="manifest-placeholder"></script>
+    <script>
+
+    const baseUrl = window.location.origin;
+    const basePath = '/';
+    
+    const manifestData = {
+        "name": "simsav social",
+        "short_name": "simsav",
+        "description": "simsav social - no algo, no politics, no ai.",
+        "start_url": baseUrl + basePath + "index.html",
+        "scope": baseUrl + basePath + "/",
+        "display": "standalone",
+        // "theme_color": "#282F3E",
+        "theme_color": "#000",
+        "orientation": "any",
+        "icons": [
+            {
+                "src": baseUrl + basePath + "logo/logo-192.png",
+                "sizes": "192x192",
+                "type": "image/png",
+                "purpose": "any"
+            },
+            {
+                "src": baseUrl + basePath + "logo/logo-192.png",
+                "sizes": "192x192",
+                "type": "image/png",
+                "purpose": "maskable"
+            },
+            {
+                "src": baseUrl + basePath + "logo/logo-512.png",
+                "sizes": "512x512",
+                "type": "image/png",
+                "purpose": "any"
+            },
+            {
+                "src": baseUrl + basePath + "logo/logo-512.png",
+                "sizes": "512x512",
+                "type": "image/png",  
+                "purpose": "maskable"
+            }
+        ],
+    };
+    
+    const stringManifest = JSON.stringify(manifestData);
+    const blob = new Blob([stringManifest], {type: 'application/json'});
+    const manifestURL = URL.createObjectURL(blob);
+    
+    const manifestLink = document.createElement('link');
+    manifestLink.rel = 'manifest';
+    manifestLink.href = manifestURL;
+    document.head.appendChild(manifestLink);
+    </script>
+    <!-- PWA thingy end -->
+
+    <script>
+        document.documentElement.dataset.theme = localStorage.getItem("theme") || "evo";
+    </script>
+
+    <title>simsav social</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

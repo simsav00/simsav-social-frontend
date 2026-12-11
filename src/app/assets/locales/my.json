@@ -1,0 +1,109 @@
+{
+    "locale": "ms-MY",
+
+    "pleaseWait": "Sila tunggu...",
+    "copiedToClipboard": "Disalin ke papan klip.",
+    "noContentFound": "Tiada kandungan ditemui.",
+    "appSettingsTitle": "Tetapan",
+    "skipToMainContent": "Langkau ke kandungan utama",
+    "saveChanges": "Simpan Perubahan",
+    "moreActions": "Tindakan Lain",
+    "no": "Tidak",
+    "cancel": "Batal",
+    "yes": "Ya",
+    "confirm": "Sahkan",
+
+    "menuHome": "Halaman utama",
+    "menuUsers": "Halaman pengguna",
+    "menuNewPost": "Halaman hantaran baharu",
+    "menuUserArea": "Halaman akaun saya",
+    "menuSettings": "Buka dialog tetapan",
+
+    "loginHeading": "Selamat kembali",
+    "loginSubheading": "Log masuk untuk bermula",
+    "loginFooterText": "Baru di sini?",
+    "loginFooterLinkText": "Cipta akaun",
+    "loginUsernamePlaceholder": "Nama pengguna",
+    "loginPasswordPlaceholder": "Kata laluan",
+    "loginButton": "Log Masuk",
+    "loginError401": "Kelayakan tidak sah.",
+    "loginErrorEmpty": "Nama pengguna atau kata laluan tidak boleh kosong.",
+
+    "registerHeading": "Mari kita mulakan",
+    "registerSubheading": "Cipta akaun",
+    "registerFooterText": "Sudah mempunyai akaun?",
+    "registerFooterLinkText": "Log Masuk",
+    "registerUsernamePlaceholder": "Nama pengguna",
+    "registerPasswordPlaceholder": "Kata laluan",
+    "registerConfirmPasswordPlaceholder": "Sahkan kata laluan",
+    "registerButton": "Daftar",
+    "registerSuccess": "Akaun berjaya dicipta, sila log masuk.",
+    "registerErrorEmpty": "Sila isi semua medan yang tersedia.",
+    "registerError409": "Pengguna dengan nama tersebut sudah wujud.",
+    "registerErrorUsername": "Nama pengguna mestilah 3-20 aksara.",
+    "registerErrorPassword": "Kata laluan mestilah 6-32 aksara.",
+    "registerErrorMismatch": "Kata laluan dan pengesahan kata laluan tidak sepadan.",
+
+    "postCardTitle": "Hantaran baharu",
+    "postEditCardTitle": "Sunting hantaran ({{id}})",
+    "postTitlePlaceholder": "Tajuk",
+    "postDescriptionPlaceholder": "Penerangan",
+    "postFilePlaceholder": "Muat naik media",
+    "postSubmitValue": "Cipta hantaran",
+    "postEditSubmitValue": "Sunting hantaran",
+    "postMissingIdentificationId": "ID hantaran tidak disertakan.",
+
+    "postErrorTitleEmpty": "Tajuk diperlukan.",
+    "postErrorTitleLength": "Tajuk mestilah 3-96 aksara.",
+    "postErrorDescLength": "Penerangan tidak boleh melebihi 620 aksara.",
+    "postErrorFileSize": "Saiz fail tidak boleh melebihi 20MB.",
+    "postMedia": "Media dihantar oleh {{username}}",
+
+    "postCardLike": "Sukai hantaran {{id}}",
+    "postCardView": "Lihat hantaran {{id}}",
+    "postCardShare": "Kongsi hantaran {{id}}",
+    "postCardEdit": "Sunting hantaran {{id}}",
+    "postCardDelete": "Padam hantaran {{id}}",
+
+    "viewPostTitle": "Lihat hantaran ({{id}})",
+    "viewPostCommentsTitle": "Komen ({{length}})",
+
+    "commentErrorEmpty": "Komen diperlukan.",
+    "commentErrorLength": "Komen tidak boleh melebihi 320 aksara",
+    "commentCardDelete": "Padam komen {{id}}",
+    "commentPlaceholder": "Komen (maks. 320)",
+    "commentSubmitValue": "Hantar komen",
+
+    "alterPasswordErrorEmpty": "Medan tidak mencukupi.",
+    "alterPasswordMismatch": "Kata laluan baharu dan pengesahan kata laluan tidak sepadan.",
+
+    "alterBioErrorLength": "Biografi tidak boleh melebihi 320 aksara.",
+
+    "alterAvatarErrorEmpty": "Avatar diperlukan.",
+    "alterAvatarErrorFilesize": "Avatar tidak boleh melebihi saiz {{size}}MB.",
+
+    "userUserPosts": "Hantaran {{username}}",
+    "userUserAvatar": "Gambar profil {{username}}",
+    "userUserPostsNone": "Pengguna ini belum menghantar apa-apa.",
+    "userPostsText": "hantaran",
+    "userLikesText": "sukaan",
+    "userJoinedText": "menyertai",
+
+    "userPwdTitle": "Tukar kata laluan",
+    "userPwdOldPlaceholder": "Kata laluan lama",
+    "userPwdNewPlaceholder": "Kata laluan baharu",
+    "userPwdConfirmPlaceholder": "Sahkan kata laluan",
+    "userPwdSubmitValue": "Tukar kata laluan",
+    "userAlterPwdSuccess": "Kata laluan berjaya ditukar.",
+
+    "userAvatarTitle": "Tukar avatar",
+    "userAlterAvatarSuccess": "Avatar berjaya ditukar, jika perubahan tidak kelihatan, sila muat semula halaman.",
+
+    "userBioTitle": "Mengenai saya",
+    "userAlterBioSuccess": "Biografi berjaya diubah.",
+    "userBioPlaceholder": "Beritahu orang lebih tentang anda.",
+
+    "userMoreActions": "Tindakan Lanjut",
+
+    "turnstileHasntVerified": "Sila sahkan captcha terlebih dahulu."
+}

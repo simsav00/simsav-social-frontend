@@ -1,0 +1,108 @@
+{
+    "locale": "en-GB",
+
+    "pleaseWait": "Pray, tarry a moment...",
+    "copiedToClipboard": "'Tis copied to thy clipboard.",
+    "noContentFound": "Nought found herein.",
+    "appSettingsTitle": "Settings",
+    "skipToMainContent": "Leap o'er to the chief matter",
+    "saveChanges": "Preserve these alterations",
+    "moreActions": "Further Deeds",
+    "no": "Nay",
+    "cancel": "Stay thy hand",
+    "yes": "Yea",
+    "confirm": "Make it so",
+
+    "menuHome": "The Homestead",
+    "menuUsers": "The Realm of Users",
+    "menuNewPost": "Inscribe a New Scroll",
+    "menuUserArea": "Mine Own Chamber",
+    "menuSettings": "Unfold the Settings Dialogue",
+
+    "loginHeading": "Welcome back, good sir/madam",
+    "loginSubheading": "Sign in to commence thy journey",
+    "loginFooterText": "Art thou new to these lands?",
+    "loginFooterLinkText": "Forge a new account",
+    "loginUsernamePlaceholder": "Thy Name",
+    "loginPasswordPlaceholder": "Thy Secret Word",
+    "loginButton": "Enter",
+    "loginError401": "Thy credentials are false.",
+    "loginErrorEmpty": "Thy name or secret word cannot be void.",
+
+    "registerHeading": "Let us begin",
+    "registerSubheading": "Forge an account",
+    "registerFooterText": "Dost thou already possess an account?",
+    "registerFooterLinkText": "Enter",
+    "registerUsernamePlaceholder": "Thy Name",
+    "registerPasswordPlaceholder": "Thy Secret Word",
+    "registerConfirmPasswordPlaceholder": "Affirm thy Secret Word",
+    "registerButton": "Register",
+    "registerSuccess": "Account forged with success; pray, log in.",
+    "registerErrorEmpty": "Prithee, fill all fields presented.",
+    "registerError409": "A soul with this name already dwells here.",
+    "registerErrorUsername": "Thy name must be betwixt 3 and 20 characters.",
+    "registerErrorPassword": "Thy secret word must be betwixt 6 and 32 characters.",
+    "registerErrorMismatch": "Thy secret word and its affirmation do not agree.",
+
+    "postCardTitle": "New Scroll",
+    "postEditCardTitle": "Amend Scroll ({{id}})",
+    "postTitlePlaceholder": "Title",
+    "postDescriptionPlaceholder": "Description",
+    "postFilePlaceholder": "Uploadeth media",
+    "postSubmitValue": "Inscribe Scroll",
+    "postEditSubmitValue": "Amend Scroll",
+    "postMissingIdentificationId": "The scroll's identification is absent.",
+
+    "postErrorTitleEmpty": "A title is requisite.",
+    "postErrorTitleLength": "Thy title must be betwixt 3 and 96 characters.",
+    "postErrorDescLength": "Thy description must not exceed 620 characters.",
+    "postErrorFileSize": "The file's weight must not surpass 20MB.",
+    "postMedia": "Media posted by {{username}}",
+
+    "postCardLike": "Bestow favour upon scroll {{id}}",
+    "postCardView": "Behold scroll {{id}}",
+    "postCardShare": "Share scroll {{id}}",
+    "postCardEdit": "Amend scroll {{id}}",
+    "postCardDelete": "Vanquish scroll {{id}}",
+
+    "viewPostTitle": "Behold Scroll ({{id}})",
+    "viewPostCommentsTitle": "Commentaries ({{length}})",
+
+    "commentErrorEmpty": "A commentary is requisite.",
+    "commentErrorLength": "Thy commentary must not exceed 320 characters",
+    "commentCardDelete": "Vanquish commentary {{id}}",
+    "commentPlaceholder": "Commentary (max. 320)",
+    "commentSubmitValue": "Post commentary",
+
+    "alterPasswordErrorEmpty": "Insufficient fields provided.",
+    "alterPasswordMismatch": "Thy new secret word and its affirmation do not agree.",
+
+    "alterBioErrorLength": "Thy biography must not exceed 320 characters.",
+
+    "alterAvatarErrorEmpty": "An avatar is requisite.",
+    "alterAvatarErrorFilesize": "Thy avatar must not exceed {{size}}MB in weight.",
+
+    "userUserPosts": "{{username}}'s Scrolls",
+    "userUserAvatar": "{{username}}'s Visage",
+    "userUserPostsNone": "This soul hath not yet inscribed a scroll.",
+    "userPostsText": "scrolls",
+    "userLikesText": "favours",
+    "userJoinedText": "joined",
+
+    "userPwdTitle": "Alter thy secret word",
+    "userPwdOldPlaceholder": "Ancient secret word",
+    "userPwdNewPlaceholder": "New secret word",
+    "userPwdConfirmPlaceholder": "Affirm secret word",
+    "userPwdSubmitValue": "Change secret word",
+    "userAlterPwdSuccess": "Thy secret word hath been changed with success.",
+
+    "userAvatarTitle": "Alter thy visage",
+    "userAlterAvatarSuccess": "Visage changed with success; if the change be not visible, pray, reload the page.",
+
+    "userBioTitle": "Concerning Mine Own Self",
+    "userAlterBioSuccess": "Biography altered with success.",
+    "userBioPlaceholder": "Tell the world more of thyself.",
+    "userMoreActions": "Further Deeds",
+
+    "turnstileHasntVerified": "We pray thee, verify the captcha first."
+}
